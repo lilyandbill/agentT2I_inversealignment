@@ -1,0 +1,28 @@
+providers:
+  caption: gemini
+  embedding: openai
+  moderation: openai
+  t2i: none
+
+models:
+  openai:
+    vision: gpt-4.1-mini
+    embedding: text-embedding-3-small
+    moderation: omni-moderation-latest
+
+  gemini:
+    vision: gemini-2.5-flash
+    embedding: gemini-embedding-001
+
+  anthropic:
+    vision: claude-sonnet-4-5
+
+  stability:
+    image_generation: stable-image-ultra
+
+runtime:
+  use_cache: true
+  cache_dir: outputs/api_cache
+  image_detail: low
+  max_retries: 3
+  retry_sleep_seconds: 2

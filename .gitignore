@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+
+data/
+models/
+outputs/
+results/
+
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+*.tar
+*.tar.gz
